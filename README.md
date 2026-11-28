@@ -31,6 +31,12 @@ I care about:
 
 ---
 
+### 🚀 Projects
+
+- **[Maison Loratu](https://maisonloratu.com)** — Vue 3 site for a children's sophrology practice in Bayonne: pre-rendered pages for SEO, online booking, contact form and a self-service admin for the owner.
+
+---
+
 ### 🛠 Workflow
 
 - AI-assisted development with custom agent rules  
