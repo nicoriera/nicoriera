@@ -4,7 +4,7 @@
 
 Based in France 🇫🇷, I build modern and scalable interfaces at **LegalySpace** using **Vue.js**, **Pinia**, and **Storybook**.
 
-I use **Cursor** daily with custom agent rules to accelerate development, reduce friction, and stay in flow.
+I work with AI coding assistants and custom agent rules to accelerate development, reduce friction, and stay in flow.
 
 Currently exploring **React**, front-end architecture, and always chasing better ways to build.
 
@@ -27,13 +27,13 @@ I care about:
 
 ### ⚡ Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=vue,pinia,storybook,react,ts,js,tailwind,sass,html,css)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=vue,pinia,react,ts,js,tailwind,sass,html,css)](https://skillicons.dev)
 
 ---
 
 ### 🛠 Workflow
 
-- Cursor power user with custom agent rules  
+- AI-assisted development with custom agent rules  
 - Component-driven development with Storybook  
 - Design systems with Tailwind CSS  
 - Focused on performance and scalability  
